@@ -12,7 +12,7 @@ categories = ["command-line-utilities"]
 exclude = [".github/", "demo/"]
 
 [dependencies]
-ansi-to-tui = "8"
+ansi-to-tui = "9"
 anyhow = "1.0.104"
 chrono = "0.4.45"
 crossterm = "0.29"
